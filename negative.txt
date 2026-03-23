@@ -1,0 +1,20 @@
+I am feeling sad today	0
+The service was bad	0
+I did not like the movie	0
+This is disappointing	0
+I am tired of this work	0
+The experience was terrible	0
+I am unhappy with the result	0
+This is not good	0
+The product is faulty	0
+I am frustrated right now	0
+The system is slow	0
+This is a bad experience	0
+I feel upset today	0
+The performance was poor	0
+I am not satisfied	0
+This did not work	0
+I am disappointed	0
+The quality is low	0
+This is not acceptable	0
+I had a bad day	0

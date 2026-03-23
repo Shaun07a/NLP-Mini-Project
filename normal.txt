@@ -1,0 +1,20 @@
+My name is Shaun	0
+My name is Rahul	0
+I am a student	0
+I am going to college	0
+I am learning Python	0
+I am writing code	0
+We are working on a project	0
+They are playing cricket	0
+This is my laptop	0
+This is a simple example	0
+The meeting is at 5 pm	0
+The class starts at 10	0
+I will call you later	0
+Please send the file	0
+I am reading a book	0
+I am watching TV	0
+We will meet tomorrow	0
+I am eating lunch	0
+He is my friend	0
+She is cooking food	0
